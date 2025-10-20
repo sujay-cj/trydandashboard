@@ -14,10 +14,14 @@
 </head>
 <body>
 
+    <!-- Updated to point to your local logo file -->
+    <img id="logo" src="Trydan logo.png" alt="Trydan Logo">
+
     <div class="dashboard-container">
         <div class="card" id="map-card">
             <div id="map"></div>
         </div>
+        
         <div id="stats-card">
             <div class="card" id="rpm-card">
                 <h2 class="card-title">RPM</h2>
@@ -28,16 +32,13 @@
                 <div class="chart-container"><canvas id="speedChart"></canvas></div>
             </div>
         </div>
-        <div class="card" id="temp-card">
-            <h2 class="card-title">Engine Temp (°C)</h2>
-            <div class="chart-container"><canvas id="tempChart"></canvas></div>
-        </div>
+        
         <div class="card" id="indicators-card">
             <div class="indicator">
                 <h2 class="card-title">GEAR</h2>
                 <span id="gear-indicator" class="indicator-value">N</span>
             </div>
-            <div class="indicator">
+             <div class="indicator">
                 <h2 class="card-title">BRAKE</h2>
                 <button id="brake-button">OFF</button>
             </div>
@@ -47,3 +48,4 @@
     <script src="script.js"></script>
 </body>
 </html>
+
